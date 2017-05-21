@@ -28,19 +28,23 @@ Rebooted
 
 ### Second boot
 * ip addr to get IP address of both the Wireless and Ethernet adaptors
+
+    ip addr
+
 * connected via SSH from Ubuntu on Windows - ssh pi@192.168.x.x
     * ethernet address test successful
     * WiFi address test successful
 * disconnected from ssh and went back to console
 
 
-Make sure all software is up-to-date
+**Make sure all software is up-to-date**
 
     sudo apt-get update
     sudo apt-get install
 
 
-Check if software dependencies are installed
+
+**Check if software dependencies are installed**
 * Checked for existence of virtualenv
 ran virtualenv and command not found returned
 
