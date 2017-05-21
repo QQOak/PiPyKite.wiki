@@ -27,16 +27,16 @@
 Rebooted
 
 ### Second boot
-* ip addr to get IP address of both the Wireless and Ethernet adaptors
+ip addr to get IP address of both the Wireless and Ethernet adaptors
 
-        ip addr
+    ip addr
 
-* connected via SSH from Ubuntu on Windows
+connected via SSH from Ubuntu on Windows
 
-        ssh pi@192.168.x.x
+    ssh pi@192.168.x.x
 
-    * ethernet address test successful
-    * WiFi address test successful
+* ethernet address test successful
+* WiFi address test successful
 * disconnected from ssh and went back to console
 
 
