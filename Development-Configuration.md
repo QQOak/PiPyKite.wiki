@@ -35,8 +35,8 @@ Rebooted
 
 
 Make sure all software is up-to-date
-* sudo apt-get update
-* sudo apt-get install
+    sudo apt-get update
+    sudo apt-get install
 
 
 Check if software dependencies are installed
