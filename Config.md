@@ -1,4 +1,6 @@
-### Development Rig
+## Development Rig
+
+### Pre-boot Configuration
 
 **Hardware**
 * Raspberry Pi 3
@@ -14,7 +16,7 @@
 * /boot/wpa_supplicant.conf provided with WiFi, not actually needed as Ethernet is used.
 * /boot/ssh file provided
 
-**First boot**
+##First boot##
 * sudo raspi-config
     * Change User Password
     * Interfacing Options - Enabled Camera
