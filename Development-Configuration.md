@@ -1,6 +1,6 @@
-## Development Rig
+# Development Rig
 
-### Pre-boot Configuration
+## Pre-boot Configuration
 
 **Hardware**
 * Raspberry Pi 3
