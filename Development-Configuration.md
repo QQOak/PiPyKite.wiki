@@ -34,13 +34,12 @@ Rebooted
 * disconnected from ssh and went back to console
 
 
+Make sure all software is up-to-date
 * sudo apt-get update
 * sudo apt-get install
 
 
-* Checked for existence of pip3
-ran pip3 command and usage instructions appeared
-
+Check if software dependencies are installed
 * Checked for existence of virtualenv
 ran virtualenv and command not found returned
 
