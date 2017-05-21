@@ -11,8 +11,8 @@
 
 **Operating System**
 * Raspian Jesse April 2017 (2017-04-10, 4.4 Kernel) burned using Etcher
-* /boot/wpa_supplicant.conf provided with WiFi, not actually needed as Ethernet is used.
-* /boot/ssh file provided
+* /boot/wpa_supplicant.conf - prepopulated with WiFi credentials.
+* /boot/ssh  - file to enable ssh at first boot
 
 # Runtime configuration Process
 
@@ -28,9 +28,9 @@
 
 * Change User Password
 * Changed host name to pipykitedev
-* Interfacing Options - Enabled Camera
+* Interfacing Options - Enable Camera
 
-_Rebooted_
+_Reboot_
 
 ### Check Connectivity
 
@@ -46,5 +46,3 @@ use both of these addresses _from Windows PC_
 
 * Ethernet address test successful
 * WiFi address test successful
-
-_disconnected from ssh and returned direct input on Raspberry Pi_
