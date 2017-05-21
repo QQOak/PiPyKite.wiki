@@ -52,7 +52,18 @@ ip addr to get IP address of both the Wireless and Ethernet adaptors
 
 
 ## Check if software dependencies are installed
-* Checked for existence of virtualenv
+
+### Python 3
+
+    python3 --version
+
+returned
+
+    python 3.4.2
+
+Confirmed Python 3 installed
+
+### Virtual Env
 ran virtualenv and command not found returned
 
 Check for existence of Pip3
