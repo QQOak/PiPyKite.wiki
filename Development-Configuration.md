@@ -53,5 +53,15 @@ ip addr to get IP address of both the Wireless and Ethernet adaptors
 * Checked for existence of virtualenv
 ran virtualenv and command not found returned
 
+Check for existence of Pip3
+
+    ~$ pip3
+    
+    Usage:
+      pip <command> [options]
+    
+    Commands:
+      ...
+
 rebooted
 
