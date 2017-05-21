@@ -16,7 +16,7 @@
 * /boot/wpa_supplicant.conf provided with WiFi, not actually needed as Ethernet is used.
 * /boot/ssh file provided
 
-##First boot##
+###First boot
 * sudo raspi-config
     * Change User Password
     * Interfacing Options - Enabled Camera
@@ -24,7 +24,9 @@
 Rebooted
 
 
-### Test Rig
+## Test Rig
+
+### Pre-Boot Configuration
 
 **Hardware**
 * Raspberry Pi Zero W
@@ -37,3 +39,10 @@ Rebooted
 * Raspian Jesse Lite April 2017 (2017-04-10, 4.4 Kernel) burned using Etcher
 * /boot/wpa_supplicant.conf provided with router WiFi details
 * /boot/ssh file provided
+
+###First boot
+* sudo raspi-config
+    * Change User Password
+    * Interfacing Options - Enabled Camera
+
+Rebooted
