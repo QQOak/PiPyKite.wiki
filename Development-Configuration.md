@@ -31,7 +31,10 @@ Rebooted
 
         ip addr
 
-* connected via SSH from Ubuntu on Windows - ssh pi@192.168.x.x
+* connected via SSH from Ubuntu on Windows
+
+        ssh pi@192.168.x.x
+
     * ethernet address test successful
     * WiFi address test successful
 * disconnected from ssh and went back to console
