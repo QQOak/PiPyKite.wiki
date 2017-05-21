@@ -19,9 +19,18 @@
 ### First boot
 * sudo raspi-config
     * Change User Password
+    * Changed host name to pipykitedev
     * Interfacing Options - Enabled Camera
 
 Rebooted
+
+### Second boot
+* ip addr to get IP address of both the Wireless and Ethernet adaptors
+* connected via SSH from Ubuntu on Windows - ssh pi@192.168.x.x
+    * ethernet address test successful
+    * WiFi address test successful
+
+rebooted
 
 
 ## Test Rig
@@ -42,7 +51,19 @@ Rebooted
 
 ### First boot
 * sudo raspi-config
-    * Change User Password
-    * Interfacing Options - Enabled Camera
+    * Changed User Password
+    * Enabled Camera
 
 Rebooted
+
+### Second boot
+* ip addr to get IP address of both the Wireless and Ethernet adaptors
+* connected via SSH from Ubuntu on Windows - ssh pi@192.168.x.x
+    * ethernet address test successful
+    * WiFi address test successful
+
+rebooted
+
+
+
+
