@@ -18,6 +18,7 @@
 * sudo raspi-config
     * Change User Password
     * Interfacing Options - Enabled Camera
+
 Rebooted
 
 
