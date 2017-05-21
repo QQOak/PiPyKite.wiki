@@ -16,6 +16,8 @@
 * /boot/wpa_supplicant.conf provided with WiFi, not actually needed as Ethernet is used.
 * /boot/ssh file provided
 
+## Runtime configuration Process
+
 ### First boot
 * sudo raspi-config
     * Change User Password
@@ -29,6 +31,12 @@ Rebooted
 * connected via SSH from Ubuntu on Windows - ssh pi@192.168.x.x
     * ethernet address test successful
     * WiFi address test successful
+
+* Checked for existence of pip3
+ran pip3 command and usage instructions appeared
+
+* Checked for existence of virtualenv
+ran virtualenv and command not found returned
 
 rebooted
 
