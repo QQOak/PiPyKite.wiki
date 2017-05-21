@@ -16,7 +16,7 @@
 * /boot/wpa_supplicant.conf provided with WiFi, not actually needed as Ethernet is used.
 * /boot/ssh file provided
 
-###First boot
+### First boot
 * sudo raspi-config
     * Change User Password
     * Interfacing Options - Enabled Camera
@@ -40,7 +40,7 @@ Rebooted
 * /boot/wpa_supplicant.conf provided with router WiFi details
 * /boot/ssh file provided
 
-###First boot
+### First boot
 * sudo raspi-config
     * Change User Password
     * Interfacing Options - Enabled Camera
