@@ -31,6 +31,10 @@ Rebooted
 * connected via SSH from Ubuntu on Windows - ssh pi@192.168.x.x
     * ethernet address test successful
     * WiFi address test successful
+* disconnected from ssh and went back to console
+
+* sudo apt-get update
+* sudo apt-get install
 
 * Checked for existence of pip3
 ran pip3 command and usage instructions appeared
