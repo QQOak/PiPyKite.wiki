@@ -56,12 +56,14 @@ ran virtualenv and command not found returned
 Check for existence of Pip3
 
     ~$ pip3
-    
+responded with the following:
     Usage:
       pip <command> [options]
     
     Commands:
       ...
+confirmed that pip3 is already installed
+
 
 rebooted
 
