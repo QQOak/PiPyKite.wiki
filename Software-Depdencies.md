@@ -1,11 +1,11 @@
-## System-wide Dependencies
+## System-wide Dependencies ##
 
 * python3
 * pip3
 * virtualenv
 
 
-## Project Depdendencies ##
+## Project Dependencies ##
 * picamera
 * flask
 
