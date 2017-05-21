@@ -11,7 +11,7 @@
 * Ethernet Connection
 * Keyboard & Mouse
 
-**Software**
+**Operating System**
 * Raspian Jesse April 2017 (2017-04-10, 4.4 Kernel) burned using Etcher
 * /boot/wpa_supplicant.conf provided with WiFi, not actually needed as Ethernet is used.
 * /boot/ssh file provided
@@ -49,7 +49,9 @@ ip addr to get IP address of both the Wireless and Ethernet adaptors
 
 
 
-**Check if software dependencies are installed**
+
+
+## Check if software dependencies are installed
 * Checked for existence of virtualenv
 ran virtualenv and command not found returned
 
