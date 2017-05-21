@@ -9,6 +9,18 @@
 * Ethernet Connection
 * Keyboard & Mouse
 
+**Software**
+* Raspian Jesse April 2017 (2017-04-10, 4.4 Kernel) burned using Etcher
+* /boot/wpa_supplicant.conf provided with WiFi, not actually needed as Ethernet is used.
+* /boot/ssh file provided
+
+**First boot**
+* sudo raspi-config
+    * Change User Password
+    * Interfacing Options - Enabled Camera
+Rebooted
+
+
 ### Test Rig
 
 **Hardware**
@@ -16,3 +28,9 @@
 * Raspberry Pi Camera Rev 2.1
 * 8GB Class 10 SD Card
 * USB Power Bank over USB
+
+
+**Software**
+* Raspian Jesse Lite April 2017 (2017-04-10, 4.4 Kernel) burned using Etcher
+* /boot/wpa_supplicant.conf provided with router WiFi details
+* /boot/ssh file provided
