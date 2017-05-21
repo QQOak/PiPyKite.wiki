@@ -31,7 +31,9 @@ ip addr to get IP address of both the Wireless and Ethernet adaptors
 
     ip addr
 
-connected via SSH from Ubuntu on Windows
+
+
+**Test to make sure we can connect via SSH via SSH from Ubuntu on Windows**
 
     ssh pi@192.168.x.x
 
