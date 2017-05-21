@@ -33,8 +33,10 @@ Rebooted
     * WiFi address test successful
 * disconnected from ssh and went back to console
 
+
 * sudo apt-get update
 * sudo apt-get install
+
 
 * Checked for existence of pip3
 ran pip3 command and usage instructions appeared
