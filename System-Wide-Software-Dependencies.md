@@ -1,14 +1,12 @@
-## System-wide Dependencies ##
+
+PiPyKite has system-wide dependencies on the following:
 
 * python3
 * pip3
-* virtualenv
+* [virtualenv & virtualenvwrapper](virtualenv-and-virtualenvwrapper-configuration)
 
 
 
-
-
-# System-wide Dependencies
 
 ### Python 3
 
@@ -37,26 +35,3 @@
 
 
 
-
-### Virtual Env
-
-    ~ $ virtualenv --version
-
-    bash: virtualenv: command not found
-
-Indicating that virtualenv is not installed.
-
-**Use pip to install virtualenv**
-
-    ~$ sudo pip install virtualenv
-
-    Downloading/unpacking virtualenv
-      Downloading virtualenv-15.1.0-py2.p3-none-any.wh1 (1.8MB): 1.8MB downloaded
-    Installing collected packages: virtualenv
-    Successfully installed virtualenv
-    Cleaning up...
-
-verify we're happy with the installation
-
-    ~ $ virtualenv --version
-    15.1.0
