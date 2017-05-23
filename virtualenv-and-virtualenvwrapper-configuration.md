@@ -1,6 +1,4 @@
-
-
-## Prepare the virtualenv environment
+## Prepare the virtualenv configuration
 
 create a .virtualenvs folder in the users home directory
 
