@@ -44,3 +44,38 @@ remove this virtual environment using
     rmvirtualenv PiPyKite
 
 and try again.
+
+
+## Set the project folder
+
+When we create a virtualenv entry for an existing folder, it does not move you into that folder by default.  To establish this link, first of all **workon** the project...
+
+    ~ $ workon PiPyKite
+    (PiPyKite) ~ $
+
+navigate to the folder containing the project and then use the **setvirtualenvproject** command to establish this link
+
+    (PiPyKite) ~ $ cd ~/Projects/PiPyKite
+    (PiPyKite) ~ $ setvirtualenvproject
+    Settings project for PiPyKite to /home/pi/Projects/PiPyKite
+
+you can test this by deactivating the project (**deactivate**), navigating to another folder and then issuing the **workon** command to make sure it moves us to the correct project folder.
+
+Check current location and then deactivate
+
+    (PiPyKite) ~ $ pwd
+    /home/pi/Projects/PiPyKite
+    (PiPyKite) ~ $ deactivate
+    ~ $
+
+Move to another folder (in this example, home)
+
+    ~ $ cd ~
+    ~ $ pwd
+    /home/pi
+
+Issue to the **workon** command
+
+    ~$ workon PiPyKite
+    (PiPyKite) ~ $ pwd
+    /home/pi/Projects/PiPyKite
