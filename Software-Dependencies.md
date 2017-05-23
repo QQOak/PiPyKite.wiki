@@ -5,11 +5,6 @@
 * virtualenv
 
 
-## Project Dependencies ##
-* picamera
-* flask
-
-
 
 
 
