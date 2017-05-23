@@ -1,11 +1,5 @@
-[Development System Configuration](Development System Configuration)
+## Setting up the development Environment
+1. [Development System Configuration](Development-System-Configuration)
 
-
-Deployment System Configuration
-
-
-Software Dependencies
-
-
-
-
+Setting up deployed environment
+1. [Deployed System Configuration](Deployed-System-Configuration)
