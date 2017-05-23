@@ -73,3 +73,20 @@ add the following two lines:
 reload the profile:
 
     ~ $ source ~/.profile
+
+
+**Test to make sure that virtualenvwrapper is configured correctly**
+
+Check the $PROJECT_HOME environmental variable is correct
+
+    ~ $ echo $PROJECT_HOME
+    /home/pi/Projects
+
+shows the correct path.  To further test, try and change to the directory in that variable
+
+    ~ $ cd $PROJECT_HOME
+    ~ $ pwd
+    /home/pi/Projects
+
+Test succeeded if the directory was changed successfully.
+
