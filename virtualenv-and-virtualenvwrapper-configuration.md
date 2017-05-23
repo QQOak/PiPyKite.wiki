@@ -63,10 +63,18 @@ start nano with the following command
 
     ~ $ nano ~/.profile
 
-add the following two lines:
+The following line enables virtualenvwrapper
 
     source /usr/local/bin/virtualenvwrapper.sh
+
+the following line sets the location of the projects folder
+
     export PROJECT_HOME="$HOME/Projects"
+
+the following line sets the default python version to python3
+
+    export VIRTUALENV_PYTHON=/usr/bin/python3
+
 
 reload the profile:
 
