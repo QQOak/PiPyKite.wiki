@@ -3,6 +3,7 @@ PiPyKite has system-wide dependencies on the following:
 
 * python3
 * pip3
+* [git](Configuring-Git)
 * [virtualenv & virtualenvwrapper](virtualenv-and-virtualenvwrapper-configuration)
 
 
