@@ -24,7 +24,7 @@ Indicating that virtualenv is not installed.
 
 **Use pip to install virtualenv**
 
-    ~$ sudo pip install virtualenv
+    ~$ sudo pip3 install virtualenv
 
     Downloading/unpacking virtualenv
       Downloading virtualenv-15.1.0-py2.p3-none-any.wh1 (1.8MB): 1.8MB downloaded
@@ -45,7 +45,7 @@ verify we're happy with the installation
 
 not installed.  Install at the system wide level
 
-    ~ $ sudo pip install virtualenvwrapper
+    ~ $ sudo pip3 install virtualenvwrapper
     Downloading/unpacking virtualenvwrapper
     Downloading virtualenvwrapper-4.7.2.tag.gz (90kB): 90kB downloaded
       ...
