@@ -57,11 +57,11 @@ not installed.  Install at the system wide level
 
 Configure the profile so that we're able to use virtualenvwrapper
 
-add the following to  ~/.profile as follows
+add the following to  ~/.bashrc as follows
 
 start nano with the following command
 
-    ~ $ nano ~/.profile
+    ~ $ nano ~/.bashrc
 
 The following line enables virtualenvwrapper
 
@@ -78,7 +78,7 @@ the following line sets the default python version to python3
 
 reload the profile:
 
-    ~ $ source ~/.profile
+    ~ $ source ~/.bashrc
 
 
 **Test to make sure that virtualenvwrapper is configured correctly**
