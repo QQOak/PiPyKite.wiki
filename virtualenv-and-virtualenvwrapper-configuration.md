@@ -63,8 +63,9 @@ start nano with the following command
 
     ~ $ nano ~/.bashrc
 
-The following line enables virtualenvwrapper
+The following lines enable virtualenvwrapper
 
+    export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
     source /usr/local/bin/virtualenvwrapper.sh
 
 the following line sets the location of the projects folder
