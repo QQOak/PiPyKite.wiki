@@ -22,9 +22,9 @@ create a Projects folder
 
 Indicating that virtualenv is not installed.
 
-**Use pip to install virtualenv**
+**Use pip3 to install virtualenv**
 
-    ~$ sudo pip install virtualenv
+    ~$ sudo3 pip install virtualenv
 
     Downloading/unpacking virtualenv
       Downloading virtualenv-15.1.0-py2.p3-none-any.wh1 (1.8MB): 1.8MB downloaded
@@ -63,18 +63,12 @@ start nano with the following command
 
     ~ $ nano ~/.bashrc
 
-The following lines enable virtualenvwrapper
+Add the following lines at the bottom of the file
 
     export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
-    source /usr/local/bin/virtualenvwrapper.sh
-
-the following line sets the location of the projects folder
-
     export PROJECT_HOME="$HOME/Projects"
-
-the following line sets the default python version to python3
-
     export VIRTUALENV_PYTHON=/usr/bin/python3
+    source /usr/local/bin/virtualenvwrapper.sh
 
 
 reload the profile:
@@ -97,3 +91,18 @@ shows the correct path.  To further test, try and change to the directory in tha
 
 Test succeeded if the directory was changed successfully.
 
+## Troubleshooting
+
+**Error when loading ~/.bashrc**
+
+    /usr/bin/python3: Error while finding spec for 'virtualenvwrapper.hook_loader' (
+    <class 'ImportError'>: No module named 'virtualenvwrapper')`
+    virtualenvwrapper.sh: There was a problem running the initialization hooks.`
+
+    If Python could not import the module virtualenvwrapper.hook._loader,
+    check that virtualenvwrapper has been installed for VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3 and that PATH is
+    set propperly.`
+
+The above error is caused when installing virtualenvwrapper with pip rather than pip3.  So solve this problem just install virtualenvwrapper with pip3:
+
+    ~ $ sudo pip3 install virtualenvwrapper
