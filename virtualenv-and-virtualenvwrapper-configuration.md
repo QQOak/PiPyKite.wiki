@@ -24,7 +24,7 @@ Indicating that virtualenv is not installed.
 
 **Use pip3 to install virtualenv**
 
-    ~$ sudo3 pip install virtualenv
+    ~$ sudo pip3 install virtualenv
 
     Downloading/unpacking virtualenv
       Downloading virtualenv-15.1.0-py2.p3-none-any.wh1 (1.8MB): 1.8MB downloaded
